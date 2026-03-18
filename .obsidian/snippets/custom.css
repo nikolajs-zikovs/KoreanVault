@@ -1,0 +1,191 @@
+/* This is your custom grid class */
+.korean-word-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+
+    /* background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px; */
+}
+
+.hangul {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.korean-word-grid > div {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid #ddd;
+    padding: 6px;
+    /* justify-content: center; */
+}
+
+.korean-word-grid-item {
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    color: #333;
+}
+
+/* Tests */
+
+/* Solo Leveling */
+
+/* Shadow Monarch System Window */
+.system-card {
+    background: linear-gradient(145deg, #0a1118 0%, #020406 100%);
+    /* border: 1px solid #00d2ff; */
+    /* box-shadow: 0 0 15px rgba(0, 210, 255, 0.2), inset 0 0 10px rgba(0, 210, 255, 0.1); */
+    padding: 20px;
+    border-radius: 2px; /* Systems are sharp, not rounded */
+    /* margin: 20px 0; */
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    position: relative;
+    color: #e0e0e0;
+}
+
+/* The "Header" with the Level/Category */
+.system-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #00d2ff;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.system-rank {
+    background: #00d2ff;
+    color: #000;
+    font-weight: 900;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.system-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.6);
+    letter-spacing: 1px;
+}
+
+/* Stats Grid */
+.system-stats {
+    display: grid;
+    /* grid-template-columns: repeat(2, 1fr); */
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.stat-item {
+    background: rgba(0, 210, 255, 0.05);
+    border-left: 2px solid #00d2ff;
+    padding: 8px 12px;
+}
+
+.stat-label {
+    font-size: 0.65rem;
+    color: #00d2ff;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 2px;
+    font-weight: bold;
+}
+
+.stat-value {
+    font-size: 1rem;
+    color: #fff;
+}
+
+/* Description/Mnemonic Box */
+.system-description {
+    margin-top: 15px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #b0c4de;
+}
+
+.system-footer {
+    margin-top: 10px;
+    font-size: 0.7rem;
+    color: #00d2ff;
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.7;
+}
+
+/* Hover Popover */
+/* 1. Target the Hover Popover specifically */
+.popover.hover-popover .pop-system-card {
+    background-color: #0d1117; 
+    margin: 0;
+    padding: 0;
+    /* border: 2px solid #00f2ff; */
+    /* box-shadow: 0 0 20px rgba(0, 242, 255, 0.4); */
+    /* padding: 15px; */
+    border-radius: 10px;
+}
+
+/* 2. Hide the Note Title and Properties inside the Popover only */
+.popover.hover-popover .pop-system-card .inline-title,
+.popover.hover-popover .pop-system-card .metadata-container {
+    display: none;
+}
+
+/* 3. Style the content inside the popover to look like a "Skill Info" box */
+.popover.hover-popover .pop-system-card p, 
+.popover.hover-popover .pop-system-card li {
+    font-family: 'Inter', sans-serif;
+    color: #e0e0e0;
+    font-size: 0.9em;
+}
+
+/* Is it control? */
+
+/* 1. Remove the default padding from the Hover Popover container */
+.popover.hover-popover .markdown-embed,
+.popover.hover-popover .markdown-embed-content,
+.popover.hover-popover .markdown-preview-view {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.popover.hover-popover .markdown-embed::-webkit-scrollbar,
+.popover.hover-popover .markdown-embed-content::-webkit-scrollbar,
+.popover.hover-popover::-webkit-scrollbar {
+    display: none;
+}
+
+/* 2. Hide the file title/header that Obsidian adds to the popover */
+.popover.hover-popover .markdown-embed-title {
+    display: none !important;
+}
+
+/* 3. Apply your "Solo Leveling" style to the very edge of the popover */
+.popover.hover-popover .pop-system-card {
+    padding: 15px; /* Control the padding inside your card here */
+    border: 2px solid #00f2ff;
+    background-color: #0d1117;
+    height: 100%;
+}
+
+/* 4. Remove the default border/shadow from Obsidian's popover to use your own */
+.popover.hover-popover {
+    border: none !important;
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.3) !important;
+    background: transparent !important;
+    /* min-height: 450px; */
+    min-width: max-content;
+    min-height: fit-content;
+}

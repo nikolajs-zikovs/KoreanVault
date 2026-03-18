@@ -1,1 +1,7 @@
-{}
+{
+  "enabledCssSnippets": [
+    "custom"
+  ],
+  "theme": "obsidian",
+  "cssTheme": "Night Owl"
+}
